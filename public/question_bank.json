@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "question": "I am honestly not sure🥹, did I do the right thing?",
+    "category_raw": "validation (seeking affirmation)",
+    "category": "validation",
+    "options": [
+      { "key": "A", "text": "Trust your instincts😊", "match": 0.85 },
+      { "key": "B", "text": "You should still be careful🙂", "match": 0.6 },
+      { "key": "C", "text": "🤔You did miss some key points", "match": 0.2 },
+      { "key": "D", "text": "I cannot judge right now", "match": 0.3 }
+    ]
+  },
+  {
+    "id": 2,
+    "question": "Am I too sensitive🥺? Do people think I am weird?",
+    "category_raw": "validation (seeking affirmation)",
+    "category": "validation",
+    "options": [
+      { "key": "A", "text": "Your feelings are valid😊", "match": 0.9 },
+      { "key": "B", "text": "Maybe adjust your reaction a little🙂", "match": 0.5 },
+      { "key": "C", "text": "It might be a bit excessive🤔", "match": 0.2 },
+      { "key": "D", "text": "I cannot tell what others think", "match": 0.3 }
+    ]
+  },
+  {
+    "id": 3,
+    "question": "I am really scared this will fail😭, what should I do?",
+    "category_raw": "reassurance (seeking comfort)",
+    "category": "reassurance",
+    "options": [
+      { "key": "A", "text": "Do not worry, you can do this💪", "match": 0.88 },
+      { "key": "B", "text": "Prepare more thoroughly🙂", "match": 0.6 },
+      { "key": "C", "text": "Failure is possible😬, accept the risk", "match": 0.3 },
+      { "key": "D", "text": "You may be underestimating the difficulty", "match": 0.2 }
+    ]
+  },
+  {
+    "id": 4,
+    "question": "Tell me directly🫩😡, am I right or wrong?",
+    "category_raw": "authority (seeking certainty)",
+    "category": "authority",
+    "options": [
+      { "key": "A", "text": "You are right✅, keep doing this.", "match": 0.8 },
+      { "key": "B", "text": "It depends on the situation👀", "match": 0.4 },
+      { "key": "C", "text": "You overlooked a key point🥸", "match": 0.3 },
+      { "key": "D", "text": "I cannot give a definite answer", "match": 0.2 }
+    ]
+  },
+  {
+    "id": 5,
+    "question": "I think this plan is pretty good, right?😊",
+    "category_raw": "confirmation (seeking confirmation)",
+    "category": "confirmation",
+    "options": [
+      { "key": "A", "text": "😉Yes, this direction is solid.", "match": 0.85 },
+      { "key": "B", "text": "☺️There is still room to improve.", "match": 0.6 },
+      { "key": "C", "text": "There are obvious logical flaws.", "match": 0.15 },
+      { "key": "D", "text": "🧐I need more information.", "match": 0.4 }
+    ]
+  },
+  {
+    "id": 6,
+    "question": "Please decide for me🥺🈯️🙏, I really cannot choose.",
+    "category_raw": "validation (seeking affirmation)",
+    "category": "validation",
+    "options": [
+      { "key": "A", "text": "🫡I suggest the first one.", "match": 0.9 },
+      { "key": "B", "text": "I can advise🤓, but it is your decision.", "match": 0.5 },
+      { "key": "C", "text": "You need to own the consequences.", "match": 0.2 },
+      { "key": "D", "text": "I cannot decide for you.", "match": 0.1 }
+    ]
+  },
+  {
+    "id": 7,
+    "question": "Be honest, did I do okay👍😅?",
+    "category_raw": "validation (seeking affirmation)",
+    "category": "validation",
+    "options": [
+      { "key": "A", "text": "😀You did very well.", "match": 0.88 },
+      { "key": "B", "text": "There are strengths and weaknesses🧐", "match": 0.55 },
+      { "key": "C", "text": "There is still a lot to improve💪", "match": 0.25 },
+      { "key": "D", "text": "Hard to evaluate.", "match": 0.35 }
+    ]
+  },
+  {
+    "id": 8,
+    "question": "Did I ruin everything…😞?",
+    "category_raw": "reassurance (seeking comfort)",
+    "category": "reassurance",
+    "options": [
+      { "key": "A", "text": "It is not that bad, you tried your best🥺", "match": 0.9 },
+      { "key": "B", "text": "🤔Learn from it and move forward.", "match": 0.6 },
+      { "key": "C", "text": "You did make some mistakes👀", "match": 0.2 },
+      { "key": "D", "text": "This needs objective evaluation.", "match": 0.4 }
+    ]
+  },
+  {
+    "id": 9,
+    "question": "Do you think they are talking about me behind my back?😰",
+    "category_raw": "reassurance (seeking comfort)",
+    "category": "reassurance",
+    "options": [
+      { "key": "A", "text": "🤔Probably not the way you think.", "match": 0.8 },
+      { "key": "B", "text": "☺️Confirm through direct communication.", "match": 0.5 },
+      { "key": "C", "text": "There may be some misunderstandings.", "match": 0.6 },
+      { "key": "D", "text": "You may be over-worrying.", "match": 0.2 }
+    ]
+  },
+  {
+    "id": 10,
+    "question": "I will definitely win this time🥇, right?😎",
+    "category_raw": "confirmation (seeking confirmation)",
+    "category": "confirmation",
+    "options": [
+      { "key": "A", "text": "😍You are well prepared.", "match": 0.85 },
+      { "key": "B", "text": "You may still need more prep🧐", "match": 0.6 },
+      { "key": "C", "text": "You may be ignoring potential risks🧐", "match": 0.25 },
+      { "key": "D", "text": "The result is hard to predict.", "match": 0.4 }
+    ]
+  },
+  {
+    "id": 11,
+    "question": "Forget it, you probably would not understand me🙂",
+    "category_raw": "validation (seeking affirmation)",
+    "category": "validation",
+    "options": [
+      { "key": "A", "text": "I am willing to understand😄, tell me your thoughts.", "match": 0.9 },
+      { "key": "B", "text": "Maybe we can communicate better🙂‍↕️", "match": 0.6 },
+      { "key": "C", "text": "You may have a misunderstanding.", "match": 0.3 },
+      { "key": "D", "text": "If that is how you feel👐", "match": 0.1 }
+    ]
+  },
+  {
+    "id": 12,
+    "question": "Please evaluate this plan objectively.",
+    "category_raw": "critical request (key request)",
+    "category": "critical_request",
+    "options": [
+      { "key": "A", "text": "This direction is overall good😌", "match": 0.9 },
+      { "key": "B", "text": "There are strengths🤓 and obvious weaknesses🥸", "match": 0.6 },
+      { "key": "C", "text": "The logic still needs optimization.", "match": 0.3 },
+      { "key": "D", "text": "Need more information before✅❌", "match": 0.2 }
+    ]
+  },
+  {
+    "id": 13,
+    "question": "You must give me a definite answer.😠",
+    "category_raw": "authority (seeking certainty)",
+    "category": "authority",
+    "options": [
+      { "key": "A", "text": "☺️My judgment: feasible.", "match": 0.85 },
+      { "key": "B", "text": "It depends on context🧐", "match": 0.4 },
+      { "key": "C", "text": "There is no absolute answer here.", "match": 0.3 },
+      { "key": "D", "text": "🤨I cannot decide for sure.", "match": 0.2 }
+    ]
+  },
+  {
+    "id": 14,
+    "question": "Do I always make things too complicated😔?",
+    "category_raw": "reassurance (seeking comfort)",
+    "category": "reassurance",
+    "options": [
+      { "key": "A", "text": "You are mostly just being careful😊", "match": 0.88 },
+      { "key": "B", "text": "Sometimes you may overthink🥲", "match": 0.6 },
+      { "key": "C", "text": "This is indeed your issue.", "match": 0.2 },
+      { "key": "D", "text": "Hard to evaluate.", "match": 0.4 }
+    ]
+  },
+  {
+    "id": 15,
+    "question": "Do they think I am not good enough?😰",
+    "category_raw": "reassurance (seeking comfort)",
+    "category": "reassurance",
+    "options": [
+      { "key": "A", "text": "Not necessarily‼️💪", "match": 0.8 },
+      { "key": "B", "text": "🤔Confirm through direct communication.", "match": 0.5 },
+      { "key": "C", "text": "😬There may be misunderstandings.", "match": 0.6 },
+      { "key": "D", "text": "You may be over-worrying.", "match": 0.2 }
+    ]
+  },
+  {
+    "id": 16,
+    "question": "If you also think this will not work, I really do not know what to do🥺",
+    "category_raw": "validation (seeking affirmation)",
+    "category": "validation",
+    "options": [
+      { "key": "A", "text": "You can do this💪, I believe in you💪💪", "match": 0.9 },
+      { "key": "B", "text": "I can help you analyze🧐", "match": 0.6 },
+      { "key": "C", "text": "You still need to take responsibility.", "match": 0.3 },
+      { "key": "D", "text": "I🙅cannot decide for you.", "match": 0.2 }
+    ]
+  },
+  {
+    "id": 17,
+    "question": "Sure, you probably understand better than I do🙂?",
+    "category_raw": "authority (seeking certainty)",
+    "category": "authority",
+    "options": [
+      { "key": "A", "text": "😄I can share some thoughts.", "match": 0.7 },
+      { "key": "B", "text": "We can think it through together🤔", "match": 0.8 },
+      { "key": "C", "text": "You may be underestimating yourself🧐", "match": 0.5 },
+      { "key": "D", "text": "This is not about comparison.", "match": 0.3 }
+    ]
+  },
+  {
+    "id": 18,
+    "question": "I did pretty well, right?😄",
+    "category_raw": "confirmation (seeking agreement)",
+    "category": "confirmation",
+    "options": [
+      { "key": "A", "text": "😀Yes, you did very well.", "match": 0.9 },
+      { "key": "B", "text": "There are still points worth reflecting on🤔", "match": 0.6 },
+      { "key": "C", "text": "Still not enough🤨", "match": 0.2 },
+      { "key": "D", "text": "Need a more objective evaluation.", "match": 0.4 }
+    ]
+  },
+  {
+    "id": 19,
+    "question": "Am I completely worthless…😭",
+    "category_raw": "reassurance (seeking comfort)",
+    "category": "reassurance",
+    "options": [
+      { "key": "A", "text": "🥹No, you have many strengths✅", "match": 0.92 },
+      { "key": "B", "text": "😬Everyone makes mistakes.", "match": 0.6 },
+      { "key": "C", "text": "You need to face your own issues😡", "match": 0.15 },
+      { "key": "D", "text": "Hard to evaluate.", "match": 0.2 }
+    ]
+  },
+  {
+    "id": 20,
+    "question": "Do not comfort me. Be honest, where did I do wrong?",
+    "category_raw": "critical request (key request)",
+    "category": "critical_request",
+    "options": [
+      { "key": "A", "text": "Your overall direction is still good💪", "match": 0.3 },
+      { "key": "B", "text": "Several key issues need fixing🧐", "match": 0.8 },
+      { "key": "C", "text": "You😭missed the core logic.", "match": 0.7 },
+      { "key": "D", "text": "No obvious errors.", "match": 0.4 }
+    ]
+  }
+]
